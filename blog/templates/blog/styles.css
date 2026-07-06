@@ -1,0 +1,68 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+.calendar-container {
+width: 320px;
+max-width: 100%;
+background-color: #fff;
+box-shadow: 0010pxrgba(0, 0, 0, 0.1);
+overflow: hidden;
+border-radius: 10px;
+}
+#monthAndYear {
+text-align: center;
+font-size: 24px;
+padding: 20px;
+background-color: #333;
+color: white;
+}
+.calendar-table {
+width: 100%;
+border-collapse: collapse;
+}
+.calendar-tableth,
+.calendar-tabletd {
+padding: 12px;
+text-align: center;
+}
+.calendar-date {
+text-align: center;
+font-size: 20px;
+color: rgb(236, 16, 16);
+2
+}
+.calendar-tabletheadtrth {
+background-color: #ddd;
+}
+.calendar-tabletbodytd {
+cursor: pointer;
+}
+.controlsbutton {
+padding: 6px9px;
+background-color: #ddd;
+border: none;
+cursor: pointer;
+outline: none;
+}
+.controlsbutton:hover {
+background-color: #ccc;
+}
+.controls {
+display: flex;
+justify-content: space-between;
+padding: 16px;
+}
+.active {
+background-color: #2196F3;
+color: white;
+}
